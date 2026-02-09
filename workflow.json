@@ -1,0 +1,55 @@
+{
+  "workflow": {
+    "name": "VoiceServe AI - Voice Customer Service",
+    "description": "Voice-based customer service workflow that handles inbound calls and answers questions using company knowledge base",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Customer Voice Call",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_agent",
+        "type": "Agent",
+        "label": "Voice Customer Service Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6989c9b62de7a36ab5cfc55a",
+        "agent_config": {
+          "name": "Voice Customer Service Agent",
+          "description": "Handles inbound customer calls, understands spoken questions, searches company knowledge base for accurate answers, and responds conversationally via voice. Maintains context across the conversation and escalates complex issues when needed.",
+          "provider_id": "openai",
+          "model": "gpt-4.1",
+          "temperature": 0.4,
+          "top_p": 0.95,
+          "voice_config": {
+            "initiator": "human",
+            "message": "",
+            "language": "English",
+            "voice": "sage"
+          },
+          "knowledge_base": {
+            "rag_id": "6989c9aa60cd1fd2d988de58",
+            "rag_name": "voiceservecompanyfaqshxbw"
+          }
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Voice Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voice_agent"
+      },
+      {
+        "source": "voice_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

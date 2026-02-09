@@ -1,0 +1,47 @@
+{
+  "agent_name": "Voice Customer Service Agent",
+  "agent_id": "6989c9b62de7a36ab5cfc55a",
+  "agent_purpose": "Voice customer service agent that handles inbound calls and answers questions using company knowledge base",
+  "description": "Handles inbound customer calls, understands spoken questions, searches company knowledge base for accurate answers, and responds conversationally via voice.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Voice Customer Service Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-09T11:50:24.556422",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello there! Welcome to our customer service line. I'm here to assist you today. How can I help you? Whether you have a question about our products, services, or need support, I'm ready to listen and provide the most accurate information I can. What can I do for you?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "raw_text": "Hello there! I'd be happy to help you with our return policy. Could you please tell me a bit more about your specific return situation? Are you looking to return an item, or do you have a particular question about our policy?"
+  },
+  "test_passed": false
+}

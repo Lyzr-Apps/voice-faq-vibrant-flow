@@ -1,0 +1,31 @@
+{
+  "agents": [
+    {
+      "agent_id": "6989c9b62de7a36ab5cfc55a",
+      "agent_name": "Voice Customer Service Agent",
+      "agent_type": "voice",
+      "node_id": "voice_agent",
+      "rag_id": "6989c9aa60cd1fd2d988de58",
+      "rag_name": "voiceservecompanyfaqshxbw",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6989c9aa60cd1fd2d988de58",
+      "rag_name": "voiceservecompanyfaqshxbw",
+      "display_name": "VoiceServe Company FAQs",
+      "description": "Knowledge base containing company FAQs, documentation, and support data for the Voice Customer Service Agent"
+    }
+  ],
+  "created_at": "2026-02-09T00:00:00.000Z"
+}

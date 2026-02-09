@@ -1,0 +1,15 @@
+{
+  "agent_name": "Voice Customer Service Agent",
+  "agent_id": "6989c9b62de7a36ab5cfc55a",
+  "test_message": "Hi, I have a question about your return policy. Can you help me?",
+  "expected_purpose": "Voice customer service agent that handles inbound calls and answers questions using company knowledge base",
+  "timestamp": "2026-02-09T11:50:24.555937",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Hello there! I'd be happy to help you with our return policy. Could you please tell me a bit more about your specific return situation? Are you looking to return an item, or do you have a particular question about our policy?"
+  },
+  "raw_response": "Hello there! I'd be happy to help you with our return policy. Could you please tell me a bit more about your specific return situation? Are you looking to return an item, or do you have a particular question about our policy?"
+}
